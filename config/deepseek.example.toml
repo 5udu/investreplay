@@ -1,0 +1,22 @@
+# 本文件仅在明确设置 RESEARCH_AGENT_CONFIG 后使用。密钥仅从本机环境或源码根目录 .env 获取。
+[server]
+host = "127.0.0.1"
+port = 8765
+
+[limits]
+max_steps = 24
+max_parallel_reads = 3
+timeout_seconds = 120
+max_model_calls = 4
+max_tokens = 16000
+max_cost_fen = 100
+max_supplements = 1
+
+[agent]
+provider = "deepseek"
+# 示例估算值，单位为分 / 百万 Token，启用前按供应商计费规则调整。
+fen_per_million_tokens = 2000
+timeout_seconds = 15
+
+[sources]
+enabled = ["a01"]

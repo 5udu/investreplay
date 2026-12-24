@@ -1,0 +1,204 @@
+{
+  "sample_date": "2026-12-21",
+  "evaluation_date": "2026-12-22",
+  "available_at": null,
+  "adopted_at": null,
+  "condition": null,
+  "universe_size": 19,
+  "universe_valid": 19,
+  "original_members": [
+    "SZ990001",
+    "SZ990002",
+    "SZ990003",
+    "SZ990004",
+    "SZ990005",
+    "SZ990006",
+    "SZ990007",
+    "SZ990008",
+    "SZ990009",
+    "SZ990010",
+    "SZ990011",
+    "SZ990012",
+    "SZ990013",
+    "SZ990014",
+    "SZ990015",
+    "SZ990016",
+    "SZ990017",
+    "SZ990018",
+    "SZ990019"
+  ],
+  "regroup_rule": "合成样例取首项含“机器人”的记录",
+  "rows": [
+    {
+      "symbol": "SZ990001",
+      "name": "合成标的01",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "105",
+      "open_pct": "1",
+      "from_open_pct": "3.9603960396039604"
+    },
+    {
+      "symbol": "SZ990002",
+      "name": "合成标的02",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "104",
+      "open_pct": "1",
+      "from_open_pct": "2.9702970297029703"
+    },
+    {
+      "symbol": "SZ990003",
+      "name": "合成标的03",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "103",
+      "open_pct": "1",
+      "from_open_pct": "1.9801980198019802"
+    },
+    {
+      "symbol": "SZ990004",
+      "name": "合成标的04",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "102",
+      "open_pct": "1",
+      "from_open_pct": "0.9900990099009901"
+    },
+    {
+      "symbol": "SZ990005",
+      "name": "合成标的05",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "101",
+      "open_pct": "1",
+      "from_open_pct": "0.0000000000000000"
+    },
+    {
+      "symbol": "SZ990006",
+      "name": "合成标的06",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "101",
+      "open_pct": "1",
+      "from_open_pct": "0.0000000000000000"
+    },
+    {
+      "symbol": "SZ990007",
+      "name": "合成标的07",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "102",
+      "open_pct": "1",
+      "from_open_pct": "0.9900990099009901"
+    },
+    {
+      "symbol": "SZ990008",
+      "name": "合成标的08",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "103",
+      "open_pct": "1",
+      "from_open_pct": "1.9801980198019802"
+    },
+    {
+      "symbol": "SZ990009",
+      "name": "合成标的09",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "104",
+      "open_pct": "1",
+      "from_open_pct": "2.9702970297029703"
+    },
+    {
+      "symbol": "SZ990010",
+      "name": "合成标的10",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "105",
+      "open_pct": "1",
+      "from_open_pct": "3.9603960396039604"
+    },
+    {
+      "symbol": "SZ990011",
+      "name": "合成标的11",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "100",
+      "open_pct": "1",
+      "from_open_pct": "-0.9900990099009901"
+    },
+    {
+      "symbol": "SZ990012",
+      "name": "合成标的12",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "99",
+      "open_pct": "1",
+      "from_open_pct": "-1.9801980198019802"
+    },
+    {
+      "symbol": "SZ990013",
+      "name": "合成标的13",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "98",
+      "open_pct": "1",
+      "from_open_pct": "-2.9702970297029703"
+    },
+    {
+      "symbol": "SZ990014",
+      "name": "合成标的14",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "97",
+      "open_pct": "1",
+      "from_open_pct": "-3.9603960396039604"
+    },
+    {
+      "symbol": "SZ990015",
+      "name": "合成标的15",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "96",
+      "open_pct": "1",
+      "from_open_pct": "-4.9504950495049505"
+    },
+    {
+      "symbol": "SZ990016",
+      "name": "合成标的16",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "95",
+      "open_pct": "1",
+      "from_open_pct": "-5.9405940594059406"
+    },
+    {
+      "symbol": "SZ990017",
+      "name": "合成标的17",
+      "reason_first": "机器人",
+      "prev_close_cny": "100",
+      "close_cny": "94",
+      "open_pct": "1",
+      "from_open_pct": "-6.9306930693069307"
+    },
+    {
+      "symbol": "SZ990018",
+      "name": "合成标的18",
+      "reason_first": "材料",
+      "prev_close_cny": "100",
+      "close_cny": "99",
+      "open_pct": "1",
+      "from_open_pct": "-1.9801980198019802"
+    },
+    {
+      "symbol": "SZ990019",
+      "name": "合成标的19",
+      "reason_first": "材料",
+      "prev_close_cny": "100",
+      "close_cny": "98",
+      "open_pct": "1",
+      "from_open_pct": "-2.9702970297029703"
+    }
+  ]
+}

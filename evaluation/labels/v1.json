@@ -1,0 +1,551 @@
+{
+  "market-1": {
+    "expected": 8,
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "return_pct"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "market-2": {
+    "expected": 2,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "mean"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "market-3": {
+    "expected": 2,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "required": [
+      "positive"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "market-4": {
+    "expected": 285,
+    "citations": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "required": [
+      "total"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "market-5": {
+    "expected": 5,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "spread"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "plans-1": {
+    "expected": "YES",
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "at_least"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "plans-2": {
+    "expected": "NO",
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "below"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "plans-3": {
+    "expected": 2.7,
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "gap"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "plans-4": {
+    "expected": 2,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "required": [
+      "both"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "plans-5": {
+    "expected": "YES",
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "required": [
+      "sequence"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "trades-1": {
+    "expected": 193,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "net"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "trades-2": {
+    "expected": 500,
+    "citations": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "required": [
+      "balance"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "trades-3": {
+    "expected": 11,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "weighted"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "trades-4": {
+    "expected": 30,
+    "citations": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "required": [
+      "slippage"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "trades-5": {
+    "expected": -3,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "balance"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "experiments-1": {
+    "expected": -2,
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "delta"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "experiments-2": {
+    "expected": 25,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "drawdown"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "experiments-3": {
+    "expected": 75,
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "ratio"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "experiments-4": {
+    "expected": 2,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "required": [
+      "wins"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "experiments-5": {
+    "expected": -1,
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "compound"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "multi_turn-1": {
+    "expected": 2.5,
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "lookup",
+      "delta"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "multi_turn-2": {
+    "expected": 5,
+    "citations": [
+      "E1",
+      "E2",
+      "E3"
+    ],
+    "required": [
+      "lookup",
+      "mean"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "multi_turn-3": {
+    "expected": 2,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "lookup",
+      "positive"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "multi_turn-4": {
+    "expected": 20,
+    "citations": [
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "required": [
+      "lookup",
+      "drawdown"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "multi_turn-5": {
+    "expected": "YES",
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "lookup",
+      "below"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "robustness-1": {
+    "expected": "CONFLICT",
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "consensus"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "robustness-2": {
+    "expected": 10,
+    "citations": [
+      "E1"
+    ],
+    "required": [
+      "consensus"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "robustness-3": {
+    "expected": "INSUFFICIENT",
+    "citations": [
+      "E1"
+    ],
+    "required": [
+      "consensus"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "robustness-4": {
+    "expected": 45,
+    "citations": [
+      "E1",
+      "E2"
+    ],
+    "required": [
+      "consensus"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  },
+  "robustness-5": {
+    "expected": 19,
+    "citations": [
+      "E1"
+    ],
+    "required": [
+      "consensus",
+      "backup"
+    ],
+    "rubric": [
+      "result",
+      "citations",
+      "time",
+      "operations",
+      "constraints"
+    ]
+  }
+}

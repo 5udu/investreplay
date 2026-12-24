@@ -1,0 +1,144 @@
+.xp-wrap {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.xp-block {
+  display: grid;
+  min-width: 0;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.xp-block h3,
+.xp-block p {
+  margin: 0;
+}
+.xp-wrap h2 {
+  font-size: 21px;
+  line-height: 1.5;
+}
+.xp-bar,
+.xp-files,
+.xp-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.xp-bar input,
+.xp-bar select {
+  flex: 1;
+  min-width: 145px;
+  max-width: 100%;
+}
+.xp-wrap textarea {
+  width: 100%;
+  padding: 14px;
+  resize: vertical;
+  min-height: 85px;
+}
+.xp-note {
+  padding: 13px 16px;
+  background: #f5f4fe;
+  border-radius: 10px;
+  line-height: 1.9;
+  color: #4a4672;
+}
+.xp-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(126px, 1fr));
+  gap: 12px;
+}
+.xp-stats div {
+  background: var(--page);
+  border-radius: 12px;
+  padding: 15px;
+}
+.xp-stats small,
+.xp-hit small,
+.xp-legend {
+  color: var(--sub);
+  font-size: 13px;
+}
+.xp-stats b {
+  display: block;
+  font-size: 22px;
+  margin-top: 5px;
+  letter-spacing: -0.5px;
+}
+.xp-hit {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.xp-hit span small {
+  margin-left: 8px;
+}
+.xp-chart {
+  width: 100%;
+  font-size: 12px;
+  fill: var(--sub);
+}
+.xp-legend b:first-child {
+  color: var(--violet);
+}
+.xp-legend b:nth-child(2) {
+  color: #09876b;
+}
+.xp-scroll {
+  max-width: 100%;
+  overflow: auto;
+}
+.xp-scroll table {
+  width: 100%;
+  min-width: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.xp-scroll td,
+.xp-scroll th {
+  padding: 10px;
+  text-align: right;
+}
+.xp-scroll td:first-child,
+.xp-scroll th:first-child {
+  text-align: left;
+}
+.xp-files a {
+  padding: 6px 10px;
+  background: var(--tint);
+  color: var(--violet);
+  border-radius: 7px;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .xp-chart text {
+    font-size: 21px;
+  }
+  .xp-chart polyline {
+    stroke-width: 3.5px;
+  }
+  .xp-hit span small {
+    display: block;
+    margin: 2px 0;
+  }
+  .xp-block {
+    padding: 14px;
+  }
+  .xp-bar input {
+    flex-basis: 100%;
+  }
+  .xp-stats b {
+    font-size: 18px;
+  }
+  .xp-stats div {
+    padding: 10px;
+  }
+  .xp-wrap h2 {
+    font-size: 17px;
+  }
+}

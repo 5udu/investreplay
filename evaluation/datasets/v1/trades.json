@@ -1,0 +1,102 @@
+[
+  {
+    "id": "trades-1",
+    "group": "trades",
+    "question": "交易复核，按买价、卖价、数量、总费用计算已实现净盈亏元",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "balance",
+      "delta",
+      "mean",
+      "net",
+      "slippage",
+      "weighted"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "trades-2",
+    "group": "trades",
+    "question": "交易复核，首项买入量随后各次卖出量，求剩余持仓股数",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "balance",
+      "delta",
+      "mean",
+      "net",
+      "slippage",
+      "weighted"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "trades-3",
+    "group": "trades",
+    "question": "交易复核，按买价、数量交替给出，求加权买入均价",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "balance",
+      "delta",
+      "mean",
+      "net",
+      "slippage",
+      "weighted"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "trades-4",
+    "group": "trades",
+    "question": "交易归因，计划买价、实际买价、股数，计算不利滑点成本元",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "balance",
+      "delta",
+      "mean",
+      "net",
+      "slippage",
+      "weighted"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "trades-5",
+    "group": "trades",
+    "question": "交易归因，按毛收益、佣金、印花税、其他费用，求扣费后盈亏元",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "balance",
+      "delta",
+      "mean",
+      "net",
+      "slippage",
+      "weighted"
+    ],
+    "max_steps": 4
+  }
+]

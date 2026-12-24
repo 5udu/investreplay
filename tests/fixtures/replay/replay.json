@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "replay": true,
+      "mode": "盘中回放",
+      "source": "InvestReplay 合成回放",
+      "code": "990088",
+      "time": "20261216145000",
+      "inputSHA256": "f9c98139ee795934fddc7c6a5558500f2e4172e509d14958be17b3f4c5786330",
+      "state": "模拟持有",
+      "selected": true,
+      "replayAt": "2026-12-16T15:31:15+08:00",
+      "entryTime": "20261216145200",
+      "lastTime": "20261216150000",
+      "entry": 10,
+      "lastPrice": 10.1,
+      "order": {
+        "qty": 300,
+        "amount": 300000,
+        "buyFee": 500,
+        "status": "持仓"
+      }
+    }
+  ]
+}

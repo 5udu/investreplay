@@ -1,0 +1,131 @@
+.tradeIntro,
+.tradeActions,
+.trMetrics,
+.trGrid,
+.tradeFilters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.tradeIntro {
+  background: linear-gradient(115deg, #fff, #eeecff);
+  padding: 26px 28px;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+.tradeIntro h2 {
+  margin: 7px 0;
+  font-size: 21px;
+}
+.tradeIntro p,
+.trGrid .meta {
+  color: var(--sub);
+}
+.tradeFilters {
+  margin: 18px 0;
+  align-items: end;
+}
+.tradeFilters label {
+  flex: 1;
+  min-width: 130px;
+  margin: 0;
+}
+.trMetrics {
+  margin: 24px 0 16px;
+}
+.trMetrics div {
+  flex: 1;
+  min-width: 130px;
+}
+.trMetrics strong {
+  display: block;
+  font-size: 25px;
+  font-variant-numeric: tabular-nums;
+}
+.trGrid {
+  align-items: stretch;
+  margin: 16px 0;
+  gap: 16px;
+}
+.trGrid > section {
+  flex: 1;
+  min-width: 0;
+}
+.trGrid h2,
+.trGrid h3 {
+  margin-bottom: 14px;
+}
+.trGrid h3 {
+  margin-top: 20px;
+}
+.trGrid .between {
+  margin: 9px 0;
+}
+.trGrid .meta {
+  margin-top: 14px;
+  overflow-wrap: anywhere;
+}
+.tradeTable {
+  overflow: auto;
+  margin: 16px 0;
+}
+.tradeTable table {
+  min-width: 650px;
+  width: 100%;
+}
+.tradeTable th,
+.tradeTable td {
+  padding: 10px 8px;
+  white-space: nowrap;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.tradeEvent {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin: 16px 0;
+  min-width: 0;
+}
+.tradeEvent legend {
+  color: var(--violet);
+  padding: 0 6px;
+}
+.tradeJson {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.tradeActions {
+  margin: 10px 0;
+}
+.tradeActions button {
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .trGrid {
+    display: block;
+  }
+  .trGrid > section {
+    margin-bottom: 14px;
+  }
+  .titleRow:has(.tradeActions) {
+    flex-wrap: wrap;
+  }
+  .tradeIntro {
+    padding: 18px;
+  }
+  .trMetrics strong {
+    font-size: 21px;
+  }
+  .tradeFilters label {
+    min-width: 40%;
+  }
+  .tradeActions {
+    gap: 6px;
+  }
+  .tradeActions button {
+    padding: 0 8px;
+  }
+}

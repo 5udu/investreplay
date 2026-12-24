@@ -1,0 +1,19 @@
+[[skills]]
+name = "plan-review"
+default = true
+version = "1"
+tools = ["search_results", "read_result", "read_topic", "draft_indicator"]
+
+[[skills]]
+name = "indicator-research"
+priority = 2
+patterns = ["策略|回测|指标|收益差|过滤|STEI|RHI"]
+version = "1"
+tools = ["search_results", "read_result", "read_topic", "draft_indicator", "strategy_inputs", "draft_strategy", "read_strategy"]
+
+[[skills]]
+name = "trade-attribution"
+priority = 1
+patterns = ["交易|成交|费用|买入|卖出|盈亏"]
+version = "1"
+tools = ["search_results", "read_result", "read_topic", "draft_indicator"]

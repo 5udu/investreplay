@@ -1,0 +1,29 @@
+{
+  "original": {
+    "n_total": 19,
+    "n_valid": 19,
+    "n_up": 10,
+    "n_loss_ge_5pct": 2,
+    "mean_close_pct": "0.315789",
+    "median_close_pct": "1.000000",
+    "mean_open_pct": "1.000000",
+    "mean_from_open_pct": "-0.677436"
+  },
+  "regrouped": {
+    "n_total": 17,
+    "n_valid": 17,
+    "n_up": 10,
+    "n_loss_ge_5pct": 2,
+    "mean_close_pct": "0.529412",
+    "median_close_pct": "1.000000",
+    "mean_open_pct": "1.000000",
+    "mean_from_open_pct": "-0.465929"
+  },
+  "original_only": [
+    "SZ990018",
+    "SZ990019"
+  ],
+  "regrouped_only": [],
+  "missing_symbols": [],
+  "verdict": "INSUFFICIENT"
+}

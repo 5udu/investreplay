@@ -1,0 +1,107 @@
+[
+  {
+    "id": "plans-1",
+    "group": "plans",
+    "question": "复盘预案，首项报价是否达到或超过第二项触发阈值",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "at_least",
+      "below",
+      "both",
+      "delta",
+      "gap",
+      "mean",
+      "sequence"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "plans-2",
+    "group": "plans",
+    "question": "复盘预案，首项报价是否严格跌破第二项止损线",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "at_least",
+      "below",
+      "both",
+      "delta",
+      "gap",
+      "mean",
+      "sequence"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "plans-3",
+    "group": "plans",
+    "question": "复盘预案，涨幅低于目标多少个百分点，目标在后",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "at_least",
+      "below",
+      "both",
+      "delta",
+      "gap",
+      "mean",
+      "sequence"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "plans-4",
+    "group": "plans",
+    "question": "复盘预案，每两项为一个标的两日涨幅，末项为阈值，统计两日均达到阈值的标的数",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "at_least",
+      "below",
+      "both",
+      "delta",
+      "gap",
+      "mean",
+      "sequence"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "plans-5",
+    "group": "plans",
+    "question": "复盘预案，前两项为触发线和止损线，其后为依次报价，是否先达到触发线再触及或跌破止损线",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "at_least",
+      "below",
+      "both",
+      "delta",
+      "gap",
+      "mean",
+      "sequence"
+    ],
+    "max_steps": 4
+  }
+]

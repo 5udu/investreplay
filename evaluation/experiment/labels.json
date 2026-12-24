@@ -1,0 +1,95 @@
+{
+  "tools": [
+    [
+      "inspect_date_window",
+      "inspect_missing_score"
+    ],
+    [
+      "inspect_date_window",
+      "inspect_missing_score"
+    ],
+    [
+      "inspect_divergence",
+      "inspect_ledger_event"
+    ],
+    [
+      "inspect_divergence",
+      "inspect_ledger_event"
+    ],
+    [
+      "inspect_date_window"
+    ],
+    [
+      "inspect_availability"
+    ],
+    [
+      "inspect_concentration"
+    ],
+    [
+      "inspect_date_window"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "accounts": [
+    {
+      "events": [
+        [
+          "BUY",
+          400,
+          510
+        ],
+        [
+          "HELD_AT_AUCTION",
+          0,
+          0
+        ],
+        [
+          "SELL_CLOSE",
+          400,
+          979
+        ]
+      ],
+      "daily": [
+        [
+          7490,
+          400,
+          979490
+        ],
+        [
+          946511,
+          0,
+          946511
+        ]
+      ]
+    },
+    {
+      "events": [
+        [
+          "BUY",
+          1200,
+          510
+        ],
+        [
+          "SELL_CLOSE",
+          1200,
+          1029
+        ]
+      ],
+      "daily": [
+        [
+          3490,
+          1200,
+          1023490
+        ],
+        [
+          1040461,
+          0,
+          1040461
+        ]
+      ]
+    }
+  ]
+}

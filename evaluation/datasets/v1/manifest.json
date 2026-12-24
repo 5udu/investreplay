@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "groups": [
+    "market",
+    "plans",
+    "trades",
+    "experiments",
+    "multi_turn",
+    "robustness"
+  ],
+  "count": 30
+}

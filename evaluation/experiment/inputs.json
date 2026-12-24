@@ -1,0 +1,140 @@
+{
+  "investigation": [
+    {
+      "difference": 11,
+      "date_count": 6,
+      "missing_count": 5,
+      "availability": true
+    },
+    {
+      "difference": 20,
+      "date_count": 8,
+      "missing_count": 12
+    },
+    {
+      "divergence": "d5",
+      "events": [
+        {
+          "arm": "B",
+          "event": "BUY",
+          "fee_fen": 520
+        }
+      ],
+      "availability": true
+    },
+    {
+      "divergence": "d7",
+      "events": [
+        {
+          "arm": "A",
+          "event": "HELD_AT_AUCTION",
+          "fee_fen": 0
+        }
+      ],
+      "months": [
+        {
+          "month": "m1",
+          "change_fen": 18
+        }
+      ]
+    },
+    {
+      "difference": 3,
+      "date_count": 3,
+      "missing_count": 0
+    },
+    {
+      "availability": true
+    },
+    {
+      "months": [
+        {
+          "month": "m1",
+          "change_fen": 11
+        },
+        {
+          "month": "m2",
+          "change_fen": -13
+        }
+      ]
+    },
+    {
+      "difference": 5,
+      "date_count": 2,
+      "missing_count": null
+    },
+    {},
+    {
+      "difference": 0
+    },
+    {
+      "divergence": null,
+      "events": []
+    },
+    {
+      "months": [],
+      "availability": false
+    }
+  ],
+  "accounts": [
+    {
+      "signals": [
+        [
+          "d1",
+          "a"
+        ],
+        [
+          "d2",
+          "b"
+        ]
+      ],
+      "prices": [
+        [
+          "a",
+          "d1",
+          2480,
+          2430,
+          2350
+        ],
+        [
+          "a",
+          "d2",
+          2400,
+          2350,
+          2430
+        ],
+        [
+          "b",
+          "d2",
+          3100,
+          3200,
+          2900
+        ]
+      ]
+    },
+    {
+      "signals": [
+        [
+          "d1",
+          "a"
+        ]
+      ],
+      "prices": [
+        [
+          "a",
+          "d1",
+          830,
+          850,
+          772
+        ],
+        [
+          "a",
+          "d2",
+          880,
+          865,
+          850
+        ]
+      ]
+    }
+  ]
+}

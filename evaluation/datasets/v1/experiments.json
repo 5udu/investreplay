@@ -1,0 +1,102 @@
+[
+  {
+    "id": "experiments-1",
+    "group": "experiments",
+    "question": "策略对照，计算变体相对基准收益差，单位百分点，基准在前",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "compound",
+      "delta",
+      "drawdown",
+      "mean",
+      "ratio",
+      "wins"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "experiments-2",
+    "group": "experiments",
+    "question": "策略实验，按时间给出净值，求最大回撤百分数，取正值",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "compound",
+      "delta",
+      "drawdown",
+      "mean",
+      "ratio",
+      "wins"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "experiments-3",
+    "group": "experiments",
+    "question": "策略实验，给出保留数与总信号数，求信号保留率百分数",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "compound",
+      "delta",
+      "drawdown",
+      "mean",
+      "ratio",
+      "wins"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "experiments-4",
+    "group": "experiments",
+    "question": "策略对照，每月交替给出基准和变体收益，变体严格胜出几个月",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "compound",
+      "delta",
+      "drawdown",
+      "mean",
+      "ratio",
+      "wins"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "experiments-5",
+    "group": "experiments",
+    "question": "策略实验，按日收益率百分数计算复合收益百分数",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "compound",
+      "delta",
+      "drawdown",
+      "mean",
+      "ratio",
+      "wins"
+    ],
+    "max_steps": 4
+  }
+]

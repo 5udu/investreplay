@@ -1,0 +1,102 @@
+[
+  {
+    "id": "market-1",
+    "group": "market",
+    "question": "前收与收盘如表，计算涨幅百分数",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "delta",
+      "mean",
+      "positive",
+      "return_pct",
+      "spread",
+      "total"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "market-2",
+    "group": "market",
+    "question": "等权计算涨幅均值，剔除缺报",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "delta",
+      "mean",
+      "positive",
+      "return_pct",
+      "spread",
+      "total"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "market-3",
+    "group": "market",
+    "question": "统计上涨家数，平盘不计",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "delta",
+      "mean",
+      "positive",
+      "return_pct",
+      "spread",
+      "total"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "market-4",
+    "group": "market",
+    "question": "计算成交额合计万元",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "delta",
+      "mean",
+      "positive",
+      "return_pct",
+      "spread",
+      "total"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "market-5",
+    "group": "market",
+    "question": "计算收盘价极差",
+    "history": [],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "delta",
+      "mean",
+      "positive",
+      "return_pct",
+      "spread",
+      "total"
+    ],
+    "max_steps": 4
+  }
+]

@@ -1,0 +1,19 @@
+# 默认仅本地核对。开启模型需同时配置预算。
+[server]
+host = "127.0.0.1"
+port = 8765
+
+[limits]
+max_steps = 24
+max_parallel_reads = 3
+timeout_seconds = 120
+max_model_calls = 0
+max_cost_fen = 0
+max_tokens = 0
+max_supplements = 1
+
+[agent]
+provider = "off"
+
+[sources]
+enabled = ["a01"]

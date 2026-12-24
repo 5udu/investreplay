@@ -1,0 +1,45 @@
+.research-form {
+  margin-block: 16px;
+}
+
+.research-form form,
+#research-session-form,
+#research-turn {
+  display: grid;
+  gap: 12px;
+  margin-block: 12px;
+  max-width: 680px;
+}
+
+.research-form form label,
+#research-session-form label,
+#research-turn label {
+  display: grid;
+  gap: 6px;
+}
+
+.research-form form button,
+#research-session-form button,
+#research-turn button {
+  justify-self: start;
+}
+
+.bench summary { cursor: pointer; font-weight: 600; }
+.bench pre { max-height: 28rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.benchScroll { overflow-x: auto; }
+.bench table { width: 100%; font-variant-numeric: tabular-nums; }
+.bench th, .bench td { padding: 8px; text-align: right; white-space: nowrap; border-bottom: 1px solid #87959c33; }
+.bench th:first-child { text-align: left; }
+.bench details { margin: 12px 0; }
+
+.research-form details {
+  margin-block: 12px;
+}
+
+.research-form pre,
+#indicator-preview pre,
+.dialogBody pre {
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

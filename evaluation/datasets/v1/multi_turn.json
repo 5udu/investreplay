@@ -1,0 +1,112 @@
+[
+  {
+    "id": "multi_turn-1",
+    "group": "multi_turn",
+    "question": "它的两期收益差是多少个百分点，用后一期减前一期",
+    "history": [
+      "定位机器人课题的历史报告"
+    ],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "below",
+      "delta",
+      "drawdown",
+      "lookup",
+      "mean",
+      "positive"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "multi_turn-2",
+    "group": "multi_turn",
+    "question": "它的三期有效均值是多少",
+    "history": [
+      "查找半导体课题已归档观察"
+    ],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "below",
+      "delta",
+      "drawdown",
+      "lookup",
+      "mean",
+      "positive"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "multi_turn-3",
+    "group": "multi_turn",
+    "question": "它有几期上涨",
+    "history": [
+      "调出航运研究的四期涨幅"
+    ],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "below",
+      "delta",
+      "drawdown",
+      "lookup",
+      "mean",
+      "positive"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "multi_turn-4",
+    "group": "multi_turn",
+    "question": "这份报告的最大回撤百分数是多少，取正值",
+    "history": [
+      "找到红利策略的历史净值报告"
+    ],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "below",
+      "delta",
+      "drawdown",
+      "lookup",
+      "mean",
+      "positive"
+    ],
+    "max_steps": 4
+  },
+  {
+    "id": "multi_turn-5",
+    "group": "multi_turn",
+    "question": "它的最新值是否严格低于反证阈值，最新值在前",
+    "history": [
+      "查看储能假设及反证材料"
+    ],
+    "as_of": "2026-01-07T15:30:00+08:00",
+    "state": {
+      "owner": "synthetic",
+      "source": "ready"
+    },
+    "allowed": [
+      "below",
+      "delta",
+      "drawdown",
+      "lookup",
+      "mean",
+      "positive"
+    ],
+    "max_steps": 4
+  }
+]

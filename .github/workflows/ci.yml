@@ -1,0 +1,55 @@
+name: InvestReplay
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    env:
+      PYTHONUTF8: '1'
+      UV_LINK_MODE: copy
+      PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.9.30
+      - name: Check source and base environment
+        run: |
+          python scripts/check_release.py
+          uv sync --locked
+          uv run --no-sync ruff check
+          uv run --no-sync ruff format --check
+          uv run --no-sync python -m pytest -q -rs
+      - name: Full tests and synthetic evaluations
+        run: |
+          uv sync --locked --extra investigation
+          uv run --no-sync python -m pytest -q
+          uv run --no-sync python -m evaluation.trade.check
+          uv run --no-sync python -m evaluation.trade.run
+          uv run --no-sync python -m evaluation.experiment.evaluate
+      - name: Build and verify archives
+        run: |
+          uv build
+          python scripts/check_release.py --dist dist
+          python scripts/test_wheel.py
+      - name: Chromium
+        run: |
+          uv pip install playwright==1.60.0
+          uv run --no-sync python -m playwright install --with-deps chromium
+          uv run --no-sync python tests/browser/check.py
+          uv run --no-sync python tests/browser/trades.py
+          uv run --no-sync python tests/browser/experiments.py
+          uv run --no-sync python tests/browser/research.py
